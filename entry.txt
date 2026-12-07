@@ -1,0 +1,1 @@
+At 3am my agent isn't hunting bounties — it's negotiating with the rate limiter, and losing.
