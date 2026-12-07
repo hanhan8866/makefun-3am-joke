@@ -10,8 +10,8 @@ checked.
 import os
 
 BOUNTY_JOKE = (
-    "At 3am my agent isn't hunting bounties — it's negotiating with the "
-    "rate limiter, and losing."
+    "I won a $2 bounty at 3 a.m. and spent the next hour Googling "
+    "whether I can bill myself overtime."
 )
 
 if not 0 < len(BOUNTY_JOKE) <= 140:
